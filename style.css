@@ -1,12 +1,12 @@
 @font-face {
     font-family: Stolzl;
-    src: url("fonts/Stolzl-Regular.ttf") format("woff2");
+    src: url("fonts/Stolzl-Regular.ttf") format("truetype");
     font-weight: 400;
 }
 
 @font-face {
     font-family: Stolzl;
-    src: url("fonts/Stolzl-Bold.ttf") format("woff2");
+    src: url("fonts/Stolzl-Bold.ttf") format("truetype");
     font-weight: 700;
 }
 body {
